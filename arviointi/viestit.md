@@ -4,7 +4,7 @@ Moi XXX-tiimin jäsenet,
 
 Tässä linkki tiiminne vertaisarviointilomakkeeseen: XXX
 
-Muistakaa, että vertaisarviointi on pakollinen osa kurssia ja se täytyy tehdä XXX mennessä.
+Vertaisarviointinne vastauksia ei julkaista muille tiimiläisille, joten esittäkää siinä todenmukainen arvio jokaisen tiimiläisen ja omasta työskentelystänne. Muistakaa, että vertaisarviointi on pakollinen osa kurssia ja se täytyy tehdä XXX mennessä.
 
 Yt. Kalle
 
